@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rudra Prasad Acharya — Backend Developer &amp; Security Enthusiast</title>
+  <meta name="description"
+    content="Rudra Prasad Acharya — Assistant Project Manager, Java backend developer and cybersecurity enthusiast. Spring Boot, Spring Security, JWT, secure REST APIs." />
+  <meta name="theme-color" content="#050810" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Rudra Prasad Acharya — Backend Developer & Security Enthusiast" />
+  <meta property="og:description" content="Java · Spring Boot · Spring Security · JWT · Secure REST APIs" />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050810'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' fill='%2300E5FF' text-anchor='middle'%3ERA%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- Floodlight / noise overlay -->
+  <div class="field-glow" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="top">
+    <div class="nav__inner container">
+      <a class="nav__brand" href="#top">
+        <span class="nav__mark">RA</span>
+        <span class="nav__brand-text">Rudra&nbsp;Prasad&nbsp;Acharya</span>
+      </a>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#about" class="nav__link"><span class="nav__num">01</span>Profile</a>
+        <a href="#skills" class="nav__link"><span class="nav__num">02</span>Attributes</a>
+        <a href="#experience" class="nav__link"><span class="nav__num">03</span>Career</a>
+        <a href="#projects" class="nav__link"><span class="nav__num">04</span>Highlights</a>
+        <a href="#education" class="nav__link"><span class="nav__num">05</span>Academy</a>
+        <a href="#contact" class="nav__link"><span class="nav__num">06</span>Contact</a>
+      </nav>
+
+      <a class="btn btn--ghost nav__cta" href="assets/Rudra-Prasad-Acharya-Resume.pdf" download>
+        Download CV
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO / PLAYER CARD ============ -->
+    <section class="hero" id="home">
+      <div class="hero__pitch-lines" aria-hidden="true"></div>
+      <div class="container hero__grid">
+
+        <div class="hero__intro">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>Kick-off · Berhampur, Odisha, IN</p>
+          <h1 class="hero__title">
+            Building secure backend
+            <span class="hero__title-accent">systems that hold the line.</span>
+          </h1>
+          <p class="hero__sub">
+            Assistant Project Manager and Java backend developer specializing in
+            <span class="hl">Spring Boot</span>, <span class="hl">Spring Security</span> and
+            <span class="hl">JWT-authenticated APIs</span>. Off the clock, I break my own
+            applications so attackers don't get the chance to.
+          </p>
+
+          <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary">View Match Highlights</a>
+            <a href="#contact" class="btn btn--outline">Request a Transfer</a>
+          </div>
+
+          <ul class="hero__social">
+            <li><a href="https://github.com/rudra-ak01" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://linkedin.com/in/rpa0911" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://www.hackerrank.com/profile/amankumar4202j" target="_blank"
+                rel="noopener">HackerRank</a></li>
+            <li><a href="mailto:rudraprasadacharya5@gmail.com">Email</a></li>
+          </ul>
+        </div>
+
+        <!-- Signature element: the player card -->
+        <div class="card-3d" id="playerCard">
+          <div class="player-card">
+            <div class="player-card__top">
+              <div class="player-card__ovr">
+                <span class="player-card__ovr-num" data-count="82">00</span>
+                <span class="player-card__ovr-label">OVR</span>
+              </div>
+              <div class="player-card__position">
+                <span>APM</span>
+                <small>Backend / Security</small>
+              </div>
+            </div>
+
+            <div class="player-card__avatar">
+              <span>RA</span>
+              <!--
+                Not using a photo for now. If you want one later, the plan
+                is different from before: instead of a circular photo here,
+                add class="player-card--photo-bg" to the .player-card div
+                above and set --card-photo in css/style.css — the image
+                will sit behind the whole card, blurred, with the dark
+                overlay already in place. See CONTENT-GUIDE.md.
+              -->
+              <div class="player-card__scan"></div>
+            </div>
+
+            <div class="player-card__name">
+              <h2>Rudra&nbsp;P.&nbsp;Acharya</h2>
+              <p>Java &middot; Spring Boot &middot; MySQL</p>
+            </div>
+
+            <ul class="player-card__stats" id="statList">
+              <li data-stat="86"><span class="stat-label">BAK</span><span class="stat-bar"><i></i></span><span
+                  class="stat-val">86</span></li>
+              <li data-stat="88"><span class="stat-label">SEC</span><span class="stat-bar"><i></i></span><span
+                  class="stat-val">88</span></li>
+              <li data-stat="84"><span class="stat-label">API</span><span class="stat-bar"><i></i></span><span
+                  class="stat-val">84</span></li>
+              <li data-stat="80"><span class="stat-label">SQL</span><span class="stat-bar"><i></i></span><span
+                  class="stat-val">80</span></li>
+              <li data-stat="70"><span class="stat-label">FE</span><span class="stat-bar"><i></i></span><span
+                  class="stat-val">70</span></li>
+              <li data-stat="76"><span class="stat-label">PM</span><span class="stat-bar"><i></i></span><span
+                  class="stat-val">76</span></li>
+            </ul>
+
+            <div class="player-card__footer">
+              <span class="badge badge--live"><i></i>Available for opportunities</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="hero__ticker" aria-hidden="true">
+        <div class="hero__ticker-track">
+          <span>JAVA</span><span>SPRING BOOT</span><span>SPRING
+            SECURITY</span><span>JWT</span><span>MYSQL</span><span>REST
+            APIS</span><span>BCRYPT</span><span>RBAC</span><span>GIT</span>
+          <span>JAVA</span><span>SPRING BOOT</span><span>SPRING
+            SECURITY</span><span>JWT</span><span>MYSQL</span><span>REST
+            APIS</span><span>BCRYPT</span><span>RBAC</span><span>GIT</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container section__grid">
+        <div class="section__head">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>01 · Profile</p>
+          <h2 class="section__title">Scouting report</h2>
+        </div>
+        <div class="section__body">
+          <p class="lede">
+            MCA graduate with a full-stack foundation who plays best in the backend third.
+            I build authentication flows, encrypt what shouldn't be read in transit, and
+            keep bad requests out with role-based access control &mdash; the unglamorous work
+            that keeps an application standing under pressure.
+          </p>
+          <p>
+            Currently at <strong>Saintellect Solutions</strong> as Assistant Project Manager,
+            coordinating Java, MERN and Python squads while keeping secure development
+            practices part of the game plan &mdash; from requirement analysis to delivery.
+            Every side project doubles as a security drill: a banking system with MPIN
+            authentication, an encryption tool built from scratch, and APIs locked down
+            with JWT and BCrypt.
+          </p>
+          <div class="about__facts">
+            <div class="fact"><span>Base</span><strong>Berhampur, Odisha</strong></div>
+            <div class="fact"><span>Role</span><strong>Assistant Project Manager</strong></div>
+            <div class="fact"><span>Focus</span><strong>Java &middot; Spring &middot; Security</strong></div>
+            <div class="fact"><span>Status</span><strong>Open to new opportunities</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>02 · Attributes</p>
+          <h2 class="section__title">Squad attributes</h2>
+          <p class="section__intro">The technical line-up, grouped by position.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <header><span class="skill-card__num">04</span>
+              <h3>Languages</h3>
+            </header>
+            <ul class="pill-list">
+              <li>Java</li>
+              <li>Python</li>
+              <li>JavaScript</li>
+              <li>SQL</li>
+              <li>C</li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-card--accent">
+            <header><span class="skill-card__num">01</span>
+              <h3>Security</h3>
+            </header>
+            <ul class="pill-list">
+              <li>JWT Authentication</li>
+              <li>BCrypt Hashing</li>
+              <li>Role-Based Access Control</li>
+              <li>SQL Injection Prevention</li>
+              <li>XSS &amp; CSRF Protection</li>
+              <li>HTTPS</li>
+              <li>Cryptography Fundamentals</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <header><span class="skill-card__num">06</span>
+              <h3>Frameworks</h3>
+            </header>
+            <ul class="pill-list">
+              <li>Spring Boot</li>
+              <li>Spring Security</li>
+              <li>JDBC</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <header><span class="skill-card__num">08</span>
+              <h3>Web</h3>
+            </header>
+            <ul class="pill-list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Bootstrap</li>
+              <li>REST APIs</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <header><span class="skill-card__num">05</span>
+              <h3>Database</h3>
+            </header>
+            <ul class="pill-list">
+              <li>MySQL</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <header><span class="skill-card__num">12</span>
+              <h3>Tooling</h3>
+            </header>
+            <ul class="pill-list">
+              <li>Git &amp; GitHub</li>
+              <li>Postman</li>
+              <li>IntelliJ / NetBeans / Eclipse</li>
+              <li>VS Code</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>03 · Career</p>
+          <h2 class="section__title">Career timeline</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline__item">
+            <div class="timeline__marker"><span>Now</span></div>
+            <div class="timeline__content">
+              <div class="timeline__meta">
+                <h3>Assistant Project Manager</h3>
+                <span class="timeline__date">06/2025 &ndash; Present</span>
+              </div>
+              <p class="timeline__org">Saintellect Solutions Pvt. Ltd &middot; Bhubaneswar, Odisha</p>
+              <ul>
+                <li>Coordinate software development activities across cross-functional teams.</li>
+                <li>Assist in project planning, requirement analysis and task management.</li>
+                <li>Collaborate with Java, MERN and Python development teams.</li>
+                <li>Support technical documentation and project delivery.</li>
+                <li>Promote secure software development practices throughout the lifecycle.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>04 · Highlights</p>
+          <h2 class="section__title">Match highlights</h2>
+          <p class="section__intro">Six projects, six different problems to defend.</p>
+        </div>
+
+        <div class="projects-grid">
+
+          <article class="project-card project-card--feature">
+            <div class="project-card__head">
+              <span class="squad-number">10</span>
+              <span class="project-card__date">05/2026 &ndash; Present</span>
+            </div>
+            <h3>Expense Tracker</h3>
+            <p>Secure expense management app with JWT-based authentication, BCrypt-hashed
+              credentials and role-based REST APIs, backed by validation and exception handling.</p>
+            <ul class="tech-list">
+              <li>Spring Boot</li>
+              <li>Spring Security</li>
+              <li>JWT</li>
+              <li>MySQL</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__head">
+              <span class="squad-number">07</span>
+              <span class="project-card__date">01/2026</span>
+            </div>
+            <h3>Message Encryption Tool</h3>
+            <p>Web-based encryption and decryption tool with a responsive interface and
+              secure backend processing logic.</p>
+            <ul class="tech-list">
+              <li>Spring Boot</li>
+              <li>JavaScript</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__head">
+              <span class="squad-number">04</span>
+              <span class="project-card__date">12/2025</span>
+            </div>
+            <h3>PHP Auth App</h3>
+            <p>Login and registration system with session management, secure authentication
+              and database-backed validation.</p>
+            <ul class="tech-list">
+              <li>PHP</li>
+              <li>MySQL</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__head">
+              <span class="squad-number">06</span>
+              <span class="project-card__date">05/2025</span>
+            </div>
+            <h3>Todo List Application</h3>
+            <p>User-based CRUD task manager with JWT authentication, ensuring each user can
+              only reach their own tasks. Clean, REST-first architecture.</p>
+            <ul class="tech-list">
+              <li>Spring Boot</li>
+              <li>JWT</li>
+              <li>MySQL</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__head">
+              <span class="squad-number">09</span>
+              <span class="project-card__date">12/2024 &ndash; 04/2025</span>
+            </div>
+            <h3>Bank Management System</h3>
+            <p>Secure desktop banking application with MPIN authentication, deposits,
+              withdrawals, fund transfers and separate admin/user roles.</p>
+            <ul class="tech-list">
+              <li>Java</li>
+              <li>JDBC</li>
+              <li>MySQL</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__head">
+              <span class="squad-number">11</span>
+              <span class="project-card__date">04/2025</span>
+            </div>
+            <h3>Birthday Website</h3>
+            <p>Animated birthday celebration page with a gallery, background music, animated
+              cards and interactive UI elements.</p>
+            <ul class="tech-list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Bootstrap</li>
+              <li>JavaScript</li>
+            </ul>
+            <a class="project-card__link" href="https://birthday-present01.netlify.app/" target="_blank"
+              rel="noopener">Live demo &rarr;</a>
+          </article>
+
+        </div>
+
+        <p class="projects-footnote">More on the bench &mdash; browse the full squad on <a
+            href="https://github.com/rudra-ak01" target="_blank" rel="noopener">GitHub</a>.</p>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION & CERTS ============ -->
+    <section class="section" id="education">
+      <div class="container section__grid">
+        <div class="section__head">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>05 · Academy</p>
+          <h2 class="section__title">Academy &amp; honors</h2>
+        </div>
+        <div class="section__body">
+          <ul class="edu-list">
+            <li class="edu-item">
+              <div class="edu-item__top">
+                <h3>Master of Computer Applications</h3>
+                <span>09/2023 &ndash; 03/2025</span>
+              </div>
+              <p>Biju Pattnaik University of Technology &middot; Bhubaneswar, Odisha</p>
+            </li>
+            <li class="edu-item">
+              <div class="edu-item__top">
+                <h3>Bachelor of Computer Applications</h3>
+                <span>2020 &ndash; 2023</span>
+              </div>
+              <p>Berhampur University &middot; Berhampur, Odisha</p>
+            </li>
+          </ul>
+
+          <h3 class="honors__title">Certifications</h3>
+          <div class="honors">
+            <div class="honor-card">
+              <span class="honor-card__badge">&#127942;</span>
+              <div>
+                <strong>Introduction to Software Engineering</strong>
+                <span>Coursera</span>
+              </div>
+            </div>
+            <div class="honor-card">
+              <span class="honor-card__badge">&#127942;</span>
+              <div>
+                <strong>Getting Started with Cisco Packet Tracer</strong>
+                <span>Cisco</span>
+              </div>
+            </div>
+            <div class="honor-card">
+              <span class="honor-card__badge">&#127942;</span>
+              <div>
+                <strong>Linux</strong>
+                <span>ASD Academy &middot; 81.9% &middot; Jul 2026</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--dark" id="contact">
+      <div class="container contact__grid">
+        <div>
+          <p class="eyebrow"><span class="eyebrow__dot"></span>06 · Contact</p>
+          <h2 class="section__title">Request a transfer</h2>
+          <p class="section__intro">
+            Open to backend and security-focused roles. Drop a line &mdash; I reply from the
+            touchline, usually within a day.
+          </p>
+
+          <ul class="contact-list">
+            <li>
+              <span>Email</span>
+              <a href="mailto:rudraprasadacharya5@gmail.com">rudraprasadacharya5@gmail.com</a>
+            </li>
+            <li>
+              <span>Phone</span>
+              <a href="tel:+918260413301">+91 82604 13301</a>
+            </li>
+            <li>
+              <span>Base</span>
+              <a href="#">Berhampur, Odisha, India</a>
+            </li>
+          </ul>
+
+          <ul class="hero__social hero__social--contact">
+            <li><a href="https://github.com/rudra-ak01" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://linkedin.com/in/rpa0911" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://www.hackerrank.com/profile/amankumar4202j" target="_blank"
+                rel="noopener">HackerRank</a></li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="What are we building?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block">Send message</button>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>&copy; <span id="year"></span> Rudra Prasad Acharya. All rights reserved.</span>
+      <span class="footer__built">Designed &amp; built for full-time deployment.</span>
+    </div>
+  </footer>
+
+  <a href="#top" class="to-top" id="toTop" aria-label="Back to top">&uarr;</a>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
