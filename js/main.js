@@ -10,7 +10,6 @@ document.addEventListener("DOMContentLoaded", () => {
   initRevealOnScroll();
   initPlayerCard();
   initBackToTop();
-  initContactForm();
 });
 
 /* Footer year */
@@ -152,31 +151,3 @@ function initBackToTop() {
   });
 }
 
-/* Contact form — client-side only. Wire this to your backend / form service. */
-function initContactForm() {
-  const form = document.getElementById("contactForm");
-  const note = document.getElementById("formNote");
-  if (!form || !note) return;
-
-  form.addEventListener("submit", (e) => {
-    e.preventDefault();
-    if (!form.checkValidity()) {
-      note.textContent = "Please fill in every field before sending.";
-      note.style.color = "var(--alert-orange)";
-      return;
-    }
-
-    const name = form.name.value.trim();
-    const email = encodeURIComponent(form.email.value.trim());
-    const message = encodeURIComponent(form.message.value.trim());
-    const subject = encodeURIComponent(`Portfolio enquiry from ${name}`);
-
-    // Falls back to a mailto draft. Swap for Formspree / EmailJS / your API
-    // in production if you want submissions without opening a mail client.
-    window.location.href = `mailto:rudraprasadacharya5@gmail.com?subject=${subject}&body=${message}%0A%0AFrom%3A%20${email}`;
-
-    note.textContent = "Opening your mail client…";
-    note.style.color = "var(--volt-lime)";
-    form.reset();
-  });
-}
