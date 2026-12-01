@@ -101,7 +101,7 @@ function initPlayerCard() {
   statList.querySelectorAll("li").forEach((li) => {
     const value = Number(li.dataset.stat || 0);
     const bar = li.querySelector(".stat-bar i");
-    if (bar) bar.style.setProperty("--fill", `${100 - value}%`);
+    if (bar) bar.style.setProperty("--fill", `${value}%`);
   });
 
   const observer = new IntersectionObserver(
