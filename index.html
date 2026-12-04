@@ -7,7 +7,7 @@
   <title>Rudra Prasad Acharya — Backend Developer &amp; Security Enthusiast</title>
   <meta name="description"
     content="Rudra Prasad Acharya — Assistant Project Manager, Java backend developer and cybersecurity enthusiast. Spring Boot, Spring Security, JWT, secure REST APIs." />
-  <meta name="theme-color" content="#f4f6f8" />
+  <meta name="theme-color" content="#5A3E2B" />
 
   <!-- Open Graph -->
   <meta property="og:title" content="Rudra Prasad Acharya — Backend Developer & Security Enthusiast" />
@@ -15,7 +15,7 @@
   <meta property="og:type" content="website" />
 
   <link rel="icon"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050810'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' fill='%2300E5FF' text-anchor='middle'%3ERA%3C/text%3E%3C/svg%3E" />
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235A3E2B'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' fill='%23D5851F' text-anchor='middle'%3ERA%3C/text%3E%3C/svg%3E" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,6 +24,18 @@
     rel="stylesheet">
 
   <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Apply saved / system theme before first paint (prevents a flash) -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", t);
+        if (t === "dark") document.querySelector('meta[name="theme-color"]').setAttribute("content", "#171717");
+      } catch (e) { }
+    })();
+  </script>
 </head>
 
 <body>
@@ -48,6 +60,25 @@
         <a href="#education" class="nav__link"><span class="nav__num">05</span>Academy</a>
         <a href="#contact" class="nav__link"><span class="nav__num">06</span>Contact</a>
       </nav>
+
+      <!-- Theme switch: a mini pitch — the ball rolls across, floodlights come on for the night match -->
+      <button class="theme-switch" id="themeToggle" type="button" role="switch" aria-checked="false"
+        aria-label="Night match (dark mode)" title="Kick off the night match">
+        <span class="theme-switch__pitch" aria-hidden="true">
+          <i class="theme-switch__light theme-switch__light--tl"></i>
+          <i class="theme-switch__light theme-switch__light--tr"></i>
+          <i class="theme-switch__light theme-switch__light--bl"></i>
+          <i class="theme-switch__light theme-switch__light--br"></i>
+          <span class="theme-switch__ball">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="10.6" fill="#fff" stroke="#1b1b1b" stroke-width="1.3" />
+              <path d="M12 7.6l4.2 3-1.6 4.9H9.4L7.8 10.6z" fill="#1b1b1b" />
+              <path d="M12 7.6V1.6M16.2 10.6l5.5-1.9M14.6 15.5l3.4 4.8M9.4 15.5L6 20.3M7.8 10.6L2.3 8.7"
+                stroke="#1b1b1b" stroke-width="1.3" fill="none" />
+            </svg>
+          </span>
+        </span>
+      </button>
 
       <a class="btn btn--ghost nav__cta" href="assets/Rudra-Prasad-Acharya-Resume.pdf" download>
         Download CV
@@ -508,6 +539,7 @@
             <label for="message">Message</label>
             <textarea id="message" name="message" rows="4" placeholder="What are we building?" required></textarea>
           </div>
+          <input type="checkbox" name="botcheck" hidden />
           <button type="submit" class="btn btn--primary btn--block">Send message</button>
           <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
         </form>

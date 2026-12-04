@@ -5,11 +5,10 @@ directly or deploy the folder as-is.
 
 ## Theme
 
-**"Night Match"** — a floodlit stadium after dark. Midnight-navy background,
-electric blue/cyan floodlight glow, volt-lime pitch accent, and a FIFA-style
-"player card" as the hero, treating your technical profile as a squad
-line-up: attributes as stat bars, projects as squad numbers, career as a
-match timeline.
+**"Sage & Walnut"** — a warm, natural palette of sage green (`#87A96B`),
+walnut brown (`#5A3E2B`), and amber glow (`#D5851F`). A FIFA-style "player
+card" frames the technical profile as a squad line-up: attributes as stat
+bars, projects as squad numbers, and career as a match timeline.
 
 - Display / numerals: **Chakra Petch**
 - Body copy: **Inter**
@@ -42,11 +41,12 @@ portfolio/
    (`github.com/rudra-ak01`) rather than individual repos — add direct repo
    links per project in `index.html` (`.project-card__link`) once they're
    public.
-3. **Contact form.** `js/main.js` currently opens a `mailto:` draft on
-   submit — zero backend required, but it depends on the visitor having a
-   mail client configured. For inbox delivery without that dependency, wire
-   the form to a service like Formspree, EmailJS, or your own endpoint (the
-   `initContactForm()` function is the only place that needs to change).
+3. **Contact form.** Create a Web3Forms access key for the inbox that should
+   receive messages, then replace `YOUR_WEB3FORMS_ACCESS_KEY` at the top of
+   `js/contact.js` with that key. Verify the recipient address through
+   Web3Forms. The static form sends directly to Web3Forms, so no Netlify
+   function, email password, or backend is needed. Never put an email or app
+   password in browser code.
 4. **Privacy note.** Date of birth was intentionally left off this version
    (it appeared on the previous portfolio) — public birth dates are an easy
    input for identity-theft and security-question guessing, which felt worth

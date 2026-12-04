@@ -5,6 +5,7 @@
 
 document.addEventListener("DOMContentLoaded", () => {
   setYear();
+  initThemeToggle();
   initNavToggle();
   initScrollSpy();
   initRevealOnScroll();
@@ -16,6 +17,59 @@ document.addEventListener("DOMContentLoaded", () => {
 function setYear() {
   const el = document.getElementById("year");
   if (el) el.textContent = new Date().getFullYear();
+}
+
+/* Day / Night match theme switch with a floodlight-style circular reveal */
+function initThemeToggle() {
+  const btn = document.getElementById("themeToggle");
+  const root = document.documentElement;
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (!btn) return;
+
+  const sync = () => {
+    const dark = root.getAttribute("data-theme") === "dark";
+    btn.setAttribute("aria-checked", String(dark));
+    btn.title = dark ? "Back to the day match" : "Kick off the night match";
+    if (meta) meta.setAttribute("content", dark ? "#171717" : "#5A3E2B");
+  };
+  sync();
+
+  const apply = (theme) => {
+    root.setAttribute("data-theme", theme);
+    try { localStorage.setItem("theme", theme); } catch (e) { /* storage blocked */ }
+    sync();
+  };
+
+  btn.addEventListener("click", () => {
+    const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    if (!document.startViewTransition || reduced) {
+      apply(next);
+      return;
+    }
+
+    // Spread the new theme outward from the switch, like floodlights flaring on
+    const rect = btn.getBoundingClientRect();
+    const x = rect.left + rect.width / 2;
+    const y = rect.top + rect.height / 2;
+    const r = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+
+    const transition = document.startViewTransition(() => apply(next));
+    transition.ready.then(() => {
+      root.animate(
+        { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${r}px at ${x}px ${y}px)`] },
+        { duration: 750, easing: "cubic-bezier(.16, 1, .3, 1)", pseudoElement: "::view-transition-new(root)" }
+      );
+    });
+  });
+
+  // Follow OS changes only if the visitor never picked a theme
+  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", (e) => {
+    let saved = null;
+    try { saved = localStorage.getItem("theme"); } catch (err) { /* ignore */ }
+    if (!saved) { root.setAttribute("data-theme", e.matches ? "dark" : "light"); sync(); }
+  });
 }
 
 /* Mobile nav toggle */
